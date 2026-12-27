@@ -1,0 +1,3 @@
+One Link of the project I would be proud of building it : https://github.com/harish0624/Washer-Inspector.git
+
+This is an Industry graded Projects prototype , I find many difficulties while doing this project because the samples they given was very low and fine tuning the model with these samples was a great task and took us nearly 15 days to fine tune the model to dedect defective metal washers correctly. 
